@@ -1,0 +1,21 @@
+{
+  "schema_version": "1.0.0",
+  "brand": "Roche",
+  "strip_variant": "Combur 10 (EXACT VARIANT PENDING LAB CONFIRMATION)",
+  "manufacturer_doc_reference": null,
+  "confirmed_by_laboratory": false,
+  "notes": "DRAFT populated from observed columns/values in data/urine dataset kama1.xlsx. Confirm exact Roche Combur 10 variant, handle-to-tip pad order, official units, whether the 11th topmost white square is a compensation pad, and meaning of * / *s / *S flags before setting confirmed_by_laboratory=true.",
+  "parameters": [
+    { "pad_index": 1, "parameter_name": "sg", "units": "specific_gravity", "categories": ["1.005", "1.01", "1.015", "1.02", "1.025", "1.03"], "analyser_equivalence": null },
+    { "pad_index": 2, "parameter_name": "ph", "units": "pH", "categories": ["5.0", "6.0", "6.5", "7.0", "8.0"], "analyser_equivalence": null },
+    { "pad_index": 3, "parameter_name": "leu", "units": "category", "categories": ["neg", "1+", "2+", "3+"], "analyser_equivalence": null },
+    { "pad_index": 4, "parameter_name": "nit", "units": "category", "categories": ["neg", "pos"], "analyser_equivalence": null },
+    { "pad_index": 5, "parameter_name": "pro", "units": "category", "categories": ["neg", "trace", "1+", "2+", "3+"], "analyser_equivalence": null },
+    { "pad_index": 6, "parameter_name": "glu", "units": "category", "categories": ["neg", "trace", "1+", "2+", "3+"], "analyser_equivalence": null },
+    { "pad_index": 7, "parameter_name": "ket", "units": "category", "categories": ["neg", "1+", "2+", "3+", "4+"], "analyser_equivalence": null },
+    { "pad_index": 8, "parameter_name": "ubg", "units": "category", "categories": ["neg", "1+", "2+", "3+"], "analyser_equivalence": null },
+    { "pad_index": 9, "parameter_name": "bil", "units": "category", "categories": ["neg", "1+", "2+", "3+"], "analyser_equivalence": null },
+    { "pad_index": 10, "parameter_name": "ery", "units": "category", "categories": ["neg", "1+", "2+", "3+"], "analyser_equivalence": null }
+  ],
+  "observed_extra_pad_note": "Visual inspection of sampled images (4794412.jpeg, 4799687.jpeg) shows 11 squares total (10 reagent pads plus 1 bright white square at the tip, possibly a compensation/control pad). Verify against the package insert."
+}

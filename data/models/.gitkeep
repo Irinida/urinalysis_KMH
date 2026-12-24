@@ -1,0 +1,2 @@
+# Place verified trained model artifacts (.json, .ubj, .pt, .onnx) here.
+# No predictions will be generated until a real trained model is available.
